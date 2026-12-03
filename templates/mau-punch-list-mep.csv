@@ -1,0 +1,13 @@
+﻿Mã tồn tại,Hệ thống,Khu vực / Vị trí,Mô tả tồn tại (Lỗi ghi nhận),Mức độ,Tổ đội phụ trách,Ngày ghi nhận,Hạn khắc phục,Trạng thái,Ảnh Trước,Ảnh Sau,Ghi chú nghiệm thu
+PL-001,Điện,Tầng 1 - Hành lang A,Máng cáp 200x100 thiếu dây tiếp địa nối giữa 2 đoạn máng,Cao,Tổ Điện 01,2026-11-18,2026-11-22,Đã đóng,Có (IMG_01),Có (IMG_01_fix),TVGS đã nghiệm thu 22/11
+PL-002,Điện,Tầng 2 - Phòng điện,Tủ DB-T2 thiếu nhãn tên lộ nhánh và sơ đồ nguyên lý dán cánh tủ,Trung bình,Tổ Điện 02,2026-11-19,2026-11-26,Đang sửa,Có (IMG_02),Chưa có,Đang in nhãn nhiệt
+PL-003,Điện,Tầng 2 - Trục B3,Mặt ổ cắm đôi lắp lệch cao độ 15mm so với công tắc kế bên,Thấp,Tổ Điện 01,2026-11-21,2026-11-27,Mở,Có (IMG_03),Chưa có,Cần căn chỉnh trước sơn hoàn thiện
+PL-004,Nước,Tầng 2 - WC Nam,Mối hàn ống PPR D32 tại van khóa nhánh có dấu rỉ nhẹ khi giữ áp,Cao,Tổ Nước 01,2026-11-18,2026-11-21,Đã đóng,Có (IMG_04),Có (IMG_04_fix),Đã cắt hàn lại và giữ áp đạt
+PL-005,Nước,Tầng hầm B1 - Trục C4,Ống thoát uPVC D110 thiếu 02 cùm treo cách đoạn nối chữ Y > 1.5m,Trung bình,Tổ Nước 02,2026-11-20,2026-11-26,Đang sửa,Có (IMG_05),Chưa có,Bổ sung ty ren M10 + cùm omega
+PL-006,HVAC,Tầng 3 - Hành lang B,Lớp bảo ôn ống gió cấp lạnh bị hở mối nối băng keo bạc 20cm,Trung bình,Tổ HVAC 01,2026-11-19,2026-11-24,Đã đóng,Có (IMG_06),Có (IMG_06_fix),Đã bọc kín chống đọng sương
+PL-007,HVAC,Tầng 4 - Phòng họp 402,"Ống thoát nước ngưng FCU độ dốc ngược, đọng nước tại co 90",Cao,Tổ HVAC 02,2026-11-22,2026-11-27,Mở,Có (IMG_07),Chưa có,Yêu cầu sửa trước khi đóng trần
+PL-008,PCCC,Tầng hầm B1 - Khu xe máy,Đầu phun Sprinkler gần dầm bê tông khoảng cách < 100mm sai tiêu chuẩn,Cao,Tổ PCCC 01,2026-11-20,2026-11-25,Đang sửa,Có (IMG_08),Chưa có,Đang dịch chuyển nhánh DN25
+PL-009,PCCC,Tầng 3 - Hành lang A,Hộp chữa cháy vách tường thiếu tem kiểm định lăng vòi và van góc,Trung bình,Tổ PCCC 01,2026-11-21,2026-11-28,Mở,Có (IMG_09),Chưa có,Bổ sung hồ sơ kiểm định CO/CQ
+PL-010,PCCC,Tầng 2 - Khu văn phòng,02 đầu báo khói chưa tháo chụp bảo vệ chống bụi sau khi hoàn thiện trần,Thấp,Tổ PCCC 02,2026-11-22,2026-11-26,Mở,Có (IMG_10),Chưa có,Tháo trước khi test liên động
+PL-011,ELV,Tầng 2 - Phòng server,"Cáp mạng trong tủ Rack 27U bó chưa gọn, thiếu nhãn đánh số 06 sợi",Trung bình,Tổ ELV 01,2026-11-19,2026-11-25,Đã đóng,Có (IMG_11),Có (IMG_11_fix),Đã bấm nhãn + đo Fluke đạt
+PL-012,ELV,Tầng 1 - Sảnh chính,"Camera IP góc sảnh bị ngược sáng, cần chỉnh lại góc lắp và WDR",Thấp,Tổ ELV 01,2026-11-23,2026-11-28,Mở,Có (IMG_12),Chưa có,Kiểm tra lại góc quay trên NVR

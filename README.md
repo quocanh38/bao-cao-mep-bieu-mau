@@ -1,0 +1,68 @@
+# Kho Biểu Mẫu Cơ Điện MEP / MEPF Việt Nam (Miễn Phí 100%)
+
+[![Website](https://img.shields.io/badge/Website-baocaomep.com-0e3a4c?style=flat-square)](https://baocaomep.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
+[![Android App](https://img.shields.io/badge/App-B%C3%A1o%20C%C3%A1o%20MEP%20Android-0f766e?style=flat-square)](https://baocaomep.com/#tai-app)
+
+Kho tài nguyên mã nguồn mở tổng hợp **8 bộ biểu mẫu Excel / Word / CSV / PDF thực chiến** và **2 công cụ Web miễn phí** dành riêng cho Chỉ huy trưởng, Kỹ sư giám sát, Kỹ sư QS / QA-QC và Nhà thầu phụ thi công **Cơ điện MEP / MEPF** (Điện, Cấp thoát nước, HVAC, PCCC, ELV) tại Việt Nam.
+
+> Dự án được duy trì bởi **[Báo Cáo MEP – Công Trường (baocaomep.com)](https://baocaomep.com/)** — Ứng dụng Android offline-first thay thế quy trình thủ công Timemark + Zalo + Word/Excel mà không cần triển khai ERP nặng.
+
+---
+
+## 1. Danh Mục 8 Biểu Mẫu MEP Tải Miễn Phí (`templates/`)
+
+Tất cả các file trong thư mục [`templates/`](templates/) đều có thể tải trực tiếp, chỉnh sửa tự do trên Microsoft Excel, Word, Google Sheets/Docs và sử dụng theo giấy phép MIT.
+
+| STT | Tên biểu mẫu | File trong repo | Hướng dẫn áp dụng chi tiết |
+| :---: | :--- | :--- | :--- |
+| **01** | **Mẫu báo cáo tiến độ tuần MEP có ảnh (PDF A4 & Excel)** | [`bao-cao-mep-mau.pdf`](templates/bao-cao-mep-mau.pdf)<br>[`mau-bao-cao-tien-do-tuan-mep.xlsx`](templates/mau-bao-cao-tien-do-tuan-mep.xlsx) | [Xem hướng dẫn & Căn cứ NĐ 06/2021](https://baocaomep.com/mau-bao-cao-tien-do-tuan-mep/) |
+| **02** | **Mẫu file BOQ MEP Excel chuẩn 5 hệ (30 hạng mục)** | [`mau-boq-mep-30-hang-muc.xlsx`](templates/mau-boq-mep-30-hang-muc.xlsx)<br>[`mau-boq-mep-30-hang-muc.csv`](templates/mau-boq-mep-30-hang-muc.csv) | [Xem quy ước đặt mã 5 hệ MEP](https://baocaomep.com/mau-boq-mep-excel/) |
+| **03** | **Mẫu bảng theo dõi tồn tại (Punch List / Defect List) MEP** | [`mau-punch-list-mep.xlsx`](templates/mau-punch-list-mep.xlsx)<br>[`mau-punch-list-mep.csv`](templates/mau-punch-list-mep.csv) | [Xem 12 lỗi mẫu & Quy tắc ảnh Trước – Sau](https://baocaomep.com/mau-punch-list-mep/) |
+| **04** | **Mẫu nhật ký thi công MEP hằng ngày (Excel)** | [`mau-nhat-ky-thi-cong-mep.xlsx`](templates/mau-nhat-ky-thi-cong-mep.xlsx) | [Xem quy định Phụ lục IIA NĐ 06/2021](https://baocaomep.com/mau-nhat-ky-thi-cong-mep/) |
+| **05** | **Mẫu biên bản nghiệm thu công việc cơ điện MEP (Word)** | [`mau-bien-ban-nghiem-thu-mep.docx`](templates/mau-bien-ban-nghiem-thu-mep.docx) | [Xem thông số đo kiểm 5 hệ MEP](https://baocaomep.com/mau-bien-ban-nghiem-thu-mep/) |
+| **06** | **Mẫu Checklist nghiệm thu 5 hệ MEP (Excel 6 sheet)** | [`mau-checklist-nghiem-thu-mep.xlsx`](templates/mau-checklist-nghiem-thu-mep.xlsx) | [Xem 25 tiêu chí kiểm tra thực chiến](https://baocaomep.com/mau-checklist-nghiem-thu-mep/) |
+| **07** | **Mẫu báo cáo tiến độ thi công ngày & nhân lực 5 tổ đội** | [`mau-bao-cao-tien-do-ngay-mep.xlsx`](templates/mau-bao-cao-tien-do-ngay-mep.xlsx) | [Xem cách phân tách Báo cáo ngày vs Tuần](https://baocaomep.com/mau-bao-cao-tien-do-ngay-mep/) |
+| **08** | **Mẫu công văn giải trình chậm tiến độ thi công MEP (Word)** | [`mau-cong-van-giai-trinh-cham-tien-do-mep.docx`](templates/mau-cong-van-giai-trinh-cham-tien-do-mep.docx) | [Xem cách kẹp ảnh đối chứng bảo vệ nhà thầu](https://baocaomep.com/mau-cong-van-giai-trinh-cham-tien-do/) |
+
+---
+
+## 2. Công Cụ Web Miễn Phí Cho Kỹ Sư Công Trường (Chạy 100% Trên Trình Duyệt)
+
+Không cần cài đặt, không tải dữ liệu lên máy chủ (100% client-side):
+
+- **[Đóng dấu Watermark ảnh công trường Online (Kiểu Timemark)](https://baocaomep.com/cong-cu/dong-dau-anh-cong-truong/)** — Chèn ngày giờ, tên công trình, tầng và mã hạng mục BOQ lên ảnh chụp hiện trường bằng HTML5 Canvas.
+- **[Tính % tiến độ tổng hợp BOQ MEP (có trọng số) Online](https://baocaomep.com/cong-cu/tinh-tien-do-boq-mep/)** — Tự tính tiến độ tổng theo giá trị hợp đồng, mức tăng điểm % tuần, copy tóm tắt gửi Zalo 1 chạm và xuất CSV.
+
+---
+
+## 3. Quy Ước Mã Hóa 5 Hệ Cơ Điện Chuẩn Hóa Trong Bộ Biểu Mẫu
+
+| Mã tiền tố | Hệ thống MEP / MEPF | Checklist nghiệm thu chuyên sâu |
+| :---: | :--- | :--- |
+| `EL` | Hệ thống Điện nặng (Máng cáp, dây dẫn, tủ DB, tiếp địa) | [Chụp ảnh nghiệm thu ẩn giấu MEP](https://baocaomep.com/huong-dan/chup-anh-nghiem-thu-an-giau-mep/) |
+| `PL` | Hệ thống Cấp thoát nước (Ống PPR, uPVC, thử áp 8–10 bar) | [Checklist nghiệm thu cấp thoát nước](https://baocaomep.com/huong-dan/checklist-nghiem-thu-cap-thoat-nuoc/) |
+| `HV` / `AC` | Điều hòa & Thông gió (Ống gió, bảo ôn, thử áp Nitơ 41–42 bar) | [Checklist nghiệm thu HVAC ống gió](https://baocaomep.com/huong-dan/checklist-nghiem-thu-hvac-ong-gio/) |
+| `FP` | Phòng cháy chữa cháy (Sprinkler, thử áp 14 bar, báo cháy) | [Báo cáo tiến độ & ảnh đối chứng PCCC / MEPF](https://baocaomep.com/huong-dan/bao-cao-tien-do-thi-cong-pccc-mepf/) |
+| `LV` | Hệ thống Điện nhẹ (LAN/Quang Fluke, Camera CCTV, PA, Access) | [Checklist nghiệm thu điện nhẹ ELV](https://baocaomep.com/huong-dan/checklist-nghiem-thu-he-thong-dien-nhe-elv/) |
+
+---
+
+## 4. Tự Động Hóa Báo Cáo Tuần Trên Điện Thoại Android (Offline 100%)
+
+Nếu dự án có từ 20–100+ hạng mục và cần báo cáo hàng tuần kèm hàng chục ảnh đối chứng ngay dưới tầng hầm không có 4G, tham khảo ứng dụng **[Báo Cáo MEP – Công Trường](https://baocaomep.com/)**:
+
+- Nhập thẳng file BOQ Excel/CSV trong repo này vào app.
+- Chấm tiến độ 1 tay (`+5%`, `+10%`, `100%`) hoặc nhập khối lượng thực tế.
+- Chụp ảnh đóng dấu watermark tiếng Việt, vẽ mũi tên khoanh lỗi trực tiếp trên ảnh.
+- Chốt báo cáo tuần bất biến (Snapshot), lọc nhanh hạng mục thiếu ảnh và xuất **PDF A4 + Excel (`.xlsx`)** gửi Zalo trong 1 chạm.
+
+---
+
+## English Summary
+
+Open-source collection of free Excel (`.xlsx`), Word (`.docx`), CSV, and PDF templates for **MEP / MEPF construction subcontractors and site engineers in Vietnam** (Electrical, Plumbing, HVAC, Fire Protection, ELV), aligned with Vietnam Decree 06/2021/ND-CP. Maintained by [baocaomep.com](https://baocaomep.com/).
+
+## Đóng góp & Giấy phép
+
+Mọi đóng góp bổ sung biểu mẫu, tiêu chuẩn TCVN/QCVN hoặc góp ý qua Pull Request / Issue đều được hoan nghênh. Phát hành theo giấy phép [MIT License](LICENSE).
