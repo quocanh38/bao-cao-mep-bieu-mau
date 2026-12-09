@@ -4,13 +4,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 [![Android App](https://img.shields.io/badge/App-B%C3%A1o%20C%C3%A1o%20MEP%20Android-0f766e?style=flat-square)](https://baocaomep.com/#tai-app)
 
-Kho tài nguyên mã nguồn mở tổng hợp **8 bộ biểu mẫu Excel / Word / CSV / PDF thực chiến** và **3 công cụ Web miễn phí** dành riêng cho Chỉ huy trưởng, Kỹ sư giám sát, Kỹ sư QS / QA-QC và Nhà thầu phụ thi công **Cơ điện MEP / MEPF** (Điện, Cấp thoát nước, HVAC, PCCC, ELV) tại Việt Nam.
+Kho tài nguyên mã nguồn mở tổng hợp **16 bộ biểu mẫu Excel / Word / CSV / PDF thực chiến** và **3 công cụ Web miễn phí** dành riêng cho Chỉ huy trưởng, Kỹ sư giám sát, Kỹ sư QS / QA-QC và Nhà thầu phụ thi công **Cơ điện MEP / MEPF** (Điện, Cấp thoát nước, HVAC, PCCC, ELV) tại Việt Nam.
 
 > Dự án được duy trì bởi **[Báo Cáo MEP – Công Trường (baocaomep.com)](https://baocaomep.com/)** — Ứng dụng Android offline-first thay thế quy trình thủ công Timemark + Zalo + Word/Excel mà không cần triển khai ERP nặng.
 
 ---
 
-## 1. Danh Mục 8 Biểu Mẫu MEP Tải Miễn Phí (`templates/`)
+## 1. Danh Mục 16 Biểu Mẫu MEP Tải Miễn Phí (`templates/`)
 
 Tất cả các file trong thư mục [`templates/`](templates/) đều có thể tải trực tiếp, chỉnh sửa tự do trên Microsoft Excel, Word, Google Sheets/Docs và sử dụng theo giấy phép MIT.
 
@@ -24,6 +24,14 @@ Tất cả các file trong thư mục [`templates/`](templates/) đều có th�
 | **06** | **Mẫu Checklist nghiệm thu 5 hệ MEP (Excel 6 sheet)** | [`mau-checklist-nghiem-thu-mep.xlsx`](templates/mau-checklist-nghiem-thu-mep.xlsx) | [Xem 25 tiêu chí kiểm tra thực chiến](https://baocaomep.com/mau-checklist-nghiem-thu-mep/) |
 | **07** | **Mẫu báo cáo tiến độ thi công ngày & nhân lực 5 tổ đội** | [`mau-bao-cao-tien-do-ngay-mep.xlsx`](templates/mau-bao-cao-tien-do-ngay-mep.xlsx) | [Xem cách phân tách Báo cáo ngày vs Tuần](https://baocaomep.com/mau-bao-cao-tien-do-ngay-mep/) |
 | **08** | **Mẫu công văn giải trình chậm tiến độ thi công MEP (Word)** | [`mau-cong-van-giai-trinh-cham-tien-do-mep.docx`](templates/mau-cong-van-giai-trinh-cham-tien-do-mep.docx) | [Xem cách kẹp ảnh đối chứng bảo vệ nhà thầu](https://baocaomep.com/mau-cong-van-giai-trinh-cham-tien-do/) |
+| **09** | **Mẫu biên bản bàn giao mặt bằng thi công MEP (Word)** | [`mau-bien-ban-ban-giao-mat-bang-thi-cong-mep.docx`](templates/mau-bien-ban-ban-giao-mat-bang-thi-cong-mep.docx) | [Xem 8 hạng mục kiểm tra hiện trạng mặt bằng](https://baocaomep.com/mau-bien-ban-ban-giao-mat-bang-thi-cong/) |
+| **10** | **Mẫu phiếu đề xuất vật tư công trường MEP (Excel 2 sheet)** | [`mau-phieu-de-xuat-vat-tu-cong-truong-mep.xlsx`](templates/mau-phieu-de-xuat-vat-tu-cong-truong-mep.xlsx) | [Xem công thức tính & theo dõi giao hàng CO/CQ](https://baocaomep.com/mau-phieu-de-xuat-vat-tu-cong-truong/) |
+| **11** | **Bộ danh mục hồ sơ hoàn công + Chạy thử T&C + Phát sinh VO** | [`mau-danh-muc-ho-so-hoan-cong-mep.xlsx`](templates/mau-danh-muc-ho-so-hoan-cong-mep.xlsx) | [Xem 18 đầu mục hoàn công chuẩn NĐ 06/2021](https://baocaomep.com/mau-ho-so-hoan-cong-mep/) |
+| **12** | **Mẫu phiếu yêu cầu nghiệm thu MEP (RFI / IAR Word)** | [`mau-phieu-yeu-cau-nghiem-thu-mep.docx`](templates/mau-phieu-yeu-cau-nghiem-thu-mep.docx) | [Xem 5 tài liệu kẹp RFI giúp TVGS duyệt nhanh](https://baocaomep.com/mau-phieu-yeu-cau-nghiem-thu-mep/) |
+| **13** | **Mẫu biên bản xử lý kỹ thuật hiện trường MEP (Word)** | [`mau-bien-ban-xu-ly-ky-thuat-hien-truong-mep.docx`](templates/mau-bien-ban-xu-ly-ky-thuat-hien-truong-mep.docx) | [Xem khung ký 4 bên làm căn cứ thanh toán VO](https://baocaomep.com/mau-bien-ban-xu-ly-ky-thuat-hien-truong/) |
+| **14** | **Mẫu biên bản đo điện trở cách điện Megger (Excel)** | [`mau-bien-ban-do-dien-tro-cach-dien-mep.xlsx`](templates/mau-bien-ban-do-dien-tro-cach-dien-mep.xlsx) | [Xem ngưỡng IEC 60364 & quy trình đo Megger](https://baocaomep.com/huong-dan/do-dien-tro-cach-dien-megger-mep/) |
+| **15** | **Mẫu biên bản đo điện trở tiếp địa TCVN (Excel)** | [`mau-bien-ban-do-dien-tro-tiep-dia-mep.xlsx`](templates/mau-bien-ban-do-dien-tro-tiep-dia-mep.xlsx) | [Xem ngưỡng TCVN 9385 & sơ đồ đo 3 cực](https://baocaomep.com/huong-dan/do-dien-tro-tiep-dia-tcvn/) |
+| **16** | **Mẫu biên bản thử áp lực đường ống MEP / PCCC (Word)** | [`mau-bien-ban-thu-ap-luc-duong-ong-mep.docx`](templates/mau-bien-ban-thu-ap-luc-duong-ong-mep.docx) | [Xem bảng tra áp suất thử 4 hệ ống chuẩn TCVN](https://baocaomep.com/huong-dan/thu-ap-luc-duong-ong-va-bien-ban-thu-ap/) |
 
 ---
 
