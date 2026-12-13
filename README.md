@@ -68,12 +68,13 @@ Nếu dự án có từ 20–100+ hạng mục và cần báo cáo hàng tuần 
 - Chấm tiến độ 1 tay (`+5%`, `+10%`, `100%`) hoặc nhập khối lượng thực tế.
 - Chụp ảnh đóng dấu watermark tiếng Việt, vẽ mũi tên khoanh lỗi trực tiếp trên ảnh.
 - Chốt báo cáo tuần bất biến (Snapshot), lọc nhanh hạng mục thiếu ảnh và xuất **PDF A4 + Excel (`.xlsx`)** gửi Zalo trong 1 chạm.
+- Xem nhanh: **[Hướng dẫn sử dụng App Báo Cáo MEP trên Android (Quy trình 5 bước & FAQ)](https://baocaomep.com/huong-dan/su-dung-app-bao-cao-mep/)**.
 
 ---
 
 ## English Summary
 
-Open-source collection of free Excel (`.xlsx`), Word (`.docx`), CSV, and PDF templates for **MEP / MEPF construction subcontractors and site engineers in Vietnam** (Electrical, Plumbing, HVAC, Fire Protection, ELV), aligned with Vietnam Decree 06/2021/ND-CP. Maintained by [baocaomep.com](https://baocaomep.com/).
+Open-source collection of **16 free Excel (`.xlsx`), Word (`.docx`), CSV, and PDF templates** and **5 client-side engineering web tools** (A4 photo-to-PDF builder, batch site-photo watermark, weighted BOQ progress, cable/breaker sizing, pipe flow & HVAC duct sizing) for **MEP / MEPF construction subcontractors and site engineers in Vietnam** (Electrical, Plumbing, HVAC, Fire Protection, ELV), aligned with Vietnam Decree 06/2021/ND-CP and TCVN standards. Maintained by [baocaomep.com](https://baocaomep.com/).
 
 ## Đóng góp & Giấy phép
 
