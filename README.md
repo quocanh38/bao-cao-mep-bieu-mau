@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 [![Android App](https://img.shields.io/badge/App-B%C3%A1o%20C%C3%A1o%20MEP%20Android-0f766e?style=flat-square)](https://baocaomep.com/#tai-app)
 
-Kho tài nguyên mã nguồn mở tổng hợp **16 bộ biểu mẫu Excel / Word / CSV / PDF thực chiến** và **3 công cụ Web miễn phí** dành riêng cho Chỉ huy trưởng, Kỹ sư giám sát, Kỹ sư QS / QA-QC và Nhà thầu phụ thi công **Cơ điện MEP / MEPF** (Điện, Cấp thoát nước, HVAC, PCCC, ELV) tại Việt Nam.
+Kho tài nguyên mã nguồn mở tổng hợp **16 bộ biểu mẫu Excel / Word / CSV / PDF thực chiến** và **5 công cụ Web miễn phí** dành riêng cho Chỉ huy trưởng, Kỹ sư giám sát, Kỹ sư QS / QA-QC và Nhà thầu phụ thi công **Cơ điện MEP / MEPF** (Điện, Cấp thoát nước, HVAC, PCCC, ELV) tại Việt Nam.
 
 > Dự án được duy trì bởi **[Báo Cáo MEP – Công Trường (baocaomep.com)](https://baocaomep.com/)** — Ứng dụng Android offline-first thay thế quy trình thủ công Timemark + Zalo + Word/Excel mà không cần triển khai ERP nặng.
 
@@ -42,7 +42,9 @@ Không cần cài đặt, không tải dữ liệu lên máy chủ (100% client-
 - **[Ghép 2–4 ảnh báo cáo công trường vào PDF A4 Online](https://baocaomep.com/cong-cu/ghep-anh-bao-cao-pdf-a4/)** — Chèn 2 hoặc 4 ảnh vào 1 trang A4 (hoặc cặp Trước–Sau Punch List), tự nén nhẹ gửi Zalo và sẵn khung chữ ký 3 cột.
 - **[Đóng dấu Watermark ảnh công trường hàng loạt Online (Kiểu Timemark)](https://baocaomep.com/cong-cu/dong-dau-anh-cong-truong/)** — Chèn ngày giờ, tên công trình, tầng và mã hạng mục BOQ lên nhiều ảnh cùng lúc bằng HTML5 Canvas.
 - **[Tính % tiến độ tổng hợp BOQ MEP (có trọng số) Online](https://baocaomep.com/cong-cu/tinh-tien-do-boq-mep/)** — Tự tính tiến độ tổng theo giá trị hợp đồng, mức tăng điểm % tuần, copy tóm tắt gửi Zalo 1 chạm và xuất CSV.
-- Tham khảo thêm: **[Top 5 App chụp ảnh có ngày giờ & địa điểm công trường (Không logo rác)](https://baocaomep.com/huong-dan/app-chup-anh-co-ngay-gio-dia-diem-cong-truong/)**.
+- **[Tính tiết diện dây dẫn & chọn Aptomat MEP Online](https://baocaomep.com/cong-cu/tinh-tiet-dien-day-dan-chon-aptomat/)** — Tính dòng tải 1 pha/3 pha, kiểm tra sụt áp theo chiều dài cáp, gợi ý cỡ dây đồng Cadivi & MCB/MCCB chuẩn TCVN.
+- **[Tính lưu lượng nước, đường kính ống & kích thước ống gió MEP](https://baocaomep.com/cong-cu/tinh-luu-luong-nuoc-duong-kinh-ong/)** — Chọn cỡ ống PPR/Thép DN theo vận tốc TCVN & tính kích thước ống gió chữ nhật/tròn HVAC.
+- Tham khảo thêm: **[Top 5 App chụp ảnh có ngày giờ & địa điểm công trường](https://baocaomep.com/huong-dan/app-chup-anh-co-ngay-gio-dia-diem-cong-truong/)** · **[Kỹ sư MEP mất bao nhiêu giờ mỗi tháng vì ghép ảnh Word?](https://baocaomep.com/huong-dan/ton-bao-nhieu-gio-ghep-anh-timemark-zalo-word/)**.
 
 ---
 
