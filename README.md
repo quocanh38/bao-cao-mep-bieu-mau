@@ -6,7 +6,7 @@
 
 Kho tài nguyên mã nguồn mở tổng hợp **16 bộ biểu mẫu Excel / Word / CSV / PDF thực chiến** và **5 công cụ Web miễn phí** dành riêng cho Chỉ huy trưởng, Kỹ sư giám sát, Kỹ sư QS / QA-QC và Nhà thầu phụ thi công **Cơ điện MEP / MEPF** (Điện, Cấp thoát nước, HVAC, PCCC, ELV) tại Việt Nam.
 
-> Dự án được duy trì bởi **[Báo Cáo MEP – Công Trường (baocaomep.com)](https://baocaomep.com/)** — Ứng dụng Android offline-first thay thế quy trình thủ công Timemark + Zalo + Word/Excel mà không cần triển khai ERP nặng.
+> Dự án được duy trì bởi **[Báo Cáo MEP (baocaomep.com)](https://baocaomep.com/)** — Ứng dụng Android offline-first thay thế quy trình thủ công Timemark + Zalo + Word/Excel mà không cần triển khai ERP nặng.
 
 ---
 
@@ -62,7 +62,7 @@ Không cần cài đặt, không tải dữ liệu lên máy chủ (100% client-
 
 ## 4. Tự Động Hóa Báo Cáo Tuần Trên Điện Thoại Android (Offline 100%)
 
-Nếu dự án có từ 20–100+ hạng mục và cần báo cáo hàng tuần kèm hàng chục ảnh đối chứng ngay dưới tầng hầm không có 4G, tham khảo ứng dụng **[Báo Cáo MEP – Công Trường](https://baocaomep.com/)**:
+Nếu dự án có từ 20–100+ hạng mục và cần báo cáo hàng tuần kèm hàng chục ảnh đối chứng ngay dưới tầng hầm không có 4G, tham khảo ứng dụng **[Báo Cáo MEP](https://baocaomep.com/)**:
 
 - Nhập thẳng file BOQ Excel/CSV trong repo này vào app.
 - Chấm tiến độ 1 tay (`+5%`, `+10%`, `100%`) hoặc nhập khối lượng thực tế.
