@@ -1,6 +1,7 @@
 # Kho Biểu Mẫu Cơ Điện MEP / MEPF Việt Nam (Miễn Phí 100%)
 
 [![Website](https://img.shields.io/badge/Website-baocaomep.com-0e3a4c?style=flat-square)](https://baocaomep.com/)
+[![Google Play](https://img.shields.io/badge/Google%20Play-B%C3%A1o%20C%C3%A1o%20MEP-01875f?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=vn.baocaomep.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 [![Android App](https://img.shields.io/badge/App-B%C3%A1o%20C%C3%A1o%20MEP%20Android-0f766e?style=flat-square)](https://baocaomep.com/#tai-app)
 
@@ -68,13 +69,14 @@ Nếu dự án có từ 20–100+ hạng mục và cần báo cáo hàng tuần 
 - Chấm tiến độ 1 tay (`+5%`, `+10%`, `100%`) hoặc nhập khối lượng thực tế.
 - Chụp ảnh đóng dấu watermark tiếng Việt, vẽ mũi tên khoanh lỗi trực tiếp trên ảnh.
 - Chốt báo cáo tuần bất biến (Snapshot), lọc nhanh hạng mục thiếu ảnh và xuất **PDF A4 + Excel (`.xlsx`)** gửi Zalo trong 1 chạm.
+- **Tải chính thức trên Google Play:** [Báo Cáo MEP – Công Trường](https://play.google.com/store/apps/details?id=vn.baocaomep.app) *(bản `.APK` dự phòng tại [baocaomep.com/#tai-app](https://baocaomep.com/#tai-app))*.
 - Xem nhanh: **[Hướng dẫn sử dụng App Báo Cáo MEP trên Android (Quy trình 5 bước & FAQ)](https://baocaomep.com/huong-dan/su-dung-app-bao-cao-mep/)**.
 
 ---
 
 ## English Summary
 
-Open-source collection of **16 free Excel (`.xlsx`), Word (`.docx`), CSV, and PDF templates** and **5 client-side engineering web tools** (A4 photo-to-PDF builder, batch site-photo watermark, weighted BOQ progress, cable/breaker sizing, pipe flow & HVAC duct sizing) for **MEP / MEPF construction subcontractors and site engineers in Vietnam** (Electrical, Plumbing, HVAC, Fire Protection, ELV), referencing Vietnam Decree 207/2026/ND-CP (which replaced Decree 06/2021/ND-CP) and TCVN standards. Maintained by [baocaomep.com](https://baocaomep.com/).
+Open-source collection of **16 free Excel (`.xlsx`), Word (`.docx`), CSV, and PDF templates** and **5 client-side engineering web tools** (A4 photo-to-PDF builder, batch site-photo watermark, weighted BOQ progress, cable/breaker sizing, pipe flow & HVAC duct sizing) for **MEP / MEPF construction subcontractors and site engineers in Vietnam** (Electrical, Plumbing, HVAC, Fire Protection, ELV), referencing Vietnam Decree 207/2026/ND-CP (which replaced Decree 06/2021/ND-CP) and TCVN standards. Maintained by [baocaomep.com](https://baocaomep.com/) · Official Android app on [Google Play](https://play.google.com/store/apps/details?id=vn.baocaomep.app).
 
 ## Đóng góp & Giấy phép
 
