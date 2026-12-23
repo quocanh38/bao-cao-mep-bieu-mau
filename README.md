@@ -9,6 +9,8 @@ Kho tài nguyên mã nguồn mở tổng hợp **16 bộ biểu mẫu Excel / Wo
 
 > Dự án được duy trì bởi **[Báo Cáo MEP (baocaomep.com)](https://baocaomep.com/)** — Ứng dụng Android offline-first thay thế quy trình thủ công Timemark + Zalo + Word/Excel mà không cần triển khai ERP nặng.
 
+**[Xem video 1 phút trên YouTube](https://www.youtube.com/shorts/GoQp4WODJqA)** (không tiếng, có phụ đề): làm báo cáo tuần trên điện thoại bằng app Báo Cáo MEP, từ nhập file Excel đến PDF A4. Dữ liệu và ảnh minh họa.
+
 ---
 
 ## 1. Danh Mục 16 Biểu Mẫu MEP Tải Miễn Phí (`templates/`)
